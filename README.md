@@ -531,7 +531,7 @@ All three files saved to: `output/<timestamp>/`
 
 ```bash
 # 1. Clone the repository
-git clone -b dev https://github.com/vishal-vwits/Warehouse-AI.git
+git clone -b dev 
 cd Warehouse-AI/warehouse_kpi_agent
 
 # 2. Create virtual environment
@@ -934,7 +934,7 @@ This project follows a schema-driven architecture. When adding new features:
 
 ## 👥 Authors
 
-- **Vishal** - [GitHub](https://github.com/vishal-vwits)
+- **Vishal** - [GitHub]
 
 ---
 

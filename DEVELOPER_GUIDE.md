@@ -454,7 +454,7 @@ Before you begin, ensure you have:
 #### 1. **Clone the Repository**
 
 ```bash
-git clone -b dev https://github.com/vishal-vwits/Warehouse-AI.git
+git clone -b dev 
 cd Warehouse-AI/warehouse_kpi_agent
 ```
 
